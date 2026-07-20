@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <title>Chromatic Scale Generator</title>
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+
+<body>
+
+
+<div class="container">
+
+
+    <h1>Chromatic Scale Generator</h1>
+
+
+
+    <div class="section">
+
+
+        <label>Samples Folder</label>
+
+
+        <input
+            type="file"
+            id="sample"
+            webkitdirectory
+            directory
+            multiple
+            accept=".wav">
+
+
+    </div>
+
+
+
+
+    <div class="section">
+
+
+        <label>Starting Note</label>
+
+
+        <select id="note">
+
+            <option>C</option>
+            <option>C#</option>
+            <option>D</option>
+            <option>D#</option>
+            <option>E</option>
+            <option>F</option>
+            <option>F#</option>
+            <option>G</option>
+            <option>G#</option>
+            <option>A</option>
+            <option>A#</option>
+            <option>B</option>
+
+        </select>
+
+
+    </div>
+
+
+
+
+
+    <div class="section">
+
+
+        <label>Starting Octave</label>
+
+
+        <select id="octave">
+
+            <option>0</option>
+            <option>1</option>
+            <option selected>2</option>
+            <option>3</option>
+            <option>4</option>
+            <option>5</option>
+
+
+        </select>
+
+
+    </div>
+
+
+
+
+
+
+    <div class="section">
+
+
+        <label>Range (Notes)</label>
+
+
+        <input
+            type="number"
+            id="range"
+            value="24">
+
+
+    </div>
+
+
+
+
+
+
+
+    <div class="section">
+
+
+        <label>Gap (seconds)</label>
+
+
+        <input
+            type="number"
+            id="gap"
+            value="0.10"
+            step="0.01">
+
+
+    </div>
+
+
+
+
+
+
+
+
+    <div class="section checkbox">
+
+
+        <label>
+
+
+            <input
+                type="checkbox"
+                id="dump">
+
+
+            Dump Individual Pitched Samples
+
+
+        </label>
+
+
+    </div>
+
+
+
+
+
+
+
+    <button id="generate">
+
+
+        Generate Chromatic Scale
+
+
+    </button>
+
+
+
+
+
+
+
+    <div class="progress">
+
+
+        <div id="bar"></div>
+
+
+    </div>
+
+
+
+
+
+
+
+    <p id="status">
+
+        Waiting...
+
+    </p>
+
+
+
+
+
+
+
+
+    <div class="section">
+
+
+        <h3>Detected Samples</h3>
+
+
+        <div id="sampleList"></div>
+
+
+    </div>
+
+
+
+
+
+
+</div>
+
+
+
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jszip/3.10.1/jszip.min.js"></script>
+<script src="script.js"></script>
+
+
+
+</body>
+
+
+</html>
